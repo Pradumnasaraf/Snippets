@@ -1,6 +1,6 @@
 {
   "name": "snippets",
-  "version": "3.4.5",
+  "version": "3.4.6",
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
